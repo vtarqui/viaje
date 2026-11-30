@@ -373,3 +373,14 @@ Ve a Comparteix amb persones o grups determinats:
 Revisem la llista de persones que apareixen, si n'hi ha una persona que no bols que tingues el compartit, has de clicar en la X a la dreta del seu nom per poder eliminar-lo.
 
 <img width="1920" height="1080" alt="Captura de pantalla (39)" src="https://github.com/user-attachments/assets/19ec8636-9bc4-429a-800d-9da75c856a41" />
+
+4.2. Comprovasio que la verifica en dues passes és activa al teu compte.
+
+Per revisar si és activat la verificació de dues passes hem d'accedir al nostre compte de **Gmial**, un cop a dins de la safata d'entrada hem d'entrar a **Compte de Google**, i a dins hem d'entrar a **Gestiona el teu Compte de Google**
+
+<img width="1920" height="1080" alt="Captura de pantalla (41)" src="https://github.com/user-attachments/assets/c12c3684-c1c8-4684-84aa-580dab0d8f6f" />
+
+Un cop a dins de **Gestiona el teu Compte de Google**, hem d'anar a l'apartat **eguretat i inici de sessió**, aquí baix del títol **Verificació en dos passos** podrem veure si és activa o no la verificació de dues passes, com jo la tinc activa surt **Activa des de: 19:51 (l'hora en què l'has activat)**.
+
+<img width="1920" height="1080" alt="Captura de pantalla (42)" src="https://github.com/user-attachments/assets/275eef5c-9725-4a0c-bacd-926b47baf241" />
+
