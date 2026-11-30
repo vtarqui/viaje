@@ -384,6 +384,8 @@ Un cop a dins de **Gestiona el teu Compte de Google**, hem d'anar a l'apartat **
 
 <img width="1920" height="1080" alt="Captura de pantalla (42)" src="https://github.com/user-attachments/assets/275eef5c-9725-4a0c-bacd-926b47baf241" />
 
+**4.3. Llista de proves d'almenys deu files per al calendari: repetició, convidat, recordatori, tasques, permisos i ruta.** 
+
 | ID | Apartat | Què s'ha provat | Com s'ha fet | Resultat | Estat |
 | :--- | :--- | :--- | :--- | :--- | :---: |
 | 1 | Ruta | Crear el calendari i els 7 dies del viatge | Fet a `CALENDARI_VICTOR_DAVID_TARQUI_CALLE` del 30/11/2026 al 06/12/2026 | Surten tots els dies ben posats per Bolívia | OK |
