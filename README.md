@@ -2,7 +2,10 @@
 <img width="260" height="58" alt="imagen_2026-11-25_202732855-removebg-preview" src="https://github.com/user-attachments/assets/cf849875-0bae-4a4c-a00e-a24fe156717d" />
 
 
-# Organitzar un viatge amb Google
+# Organitzar un viatge amb Google a
+
+<img width="1672" height="941" alt="Bolivia_ Paisajes y ciudades emblemáticas" src="https://github.com/user-attachments/assets/4f148685-7b3a-4bd2-997e-9fe5a4242928" />
+
 
 ### **Fase 1 el correu**
 
