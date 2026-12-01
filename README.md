@@ -72,8 +72,13 @@ Proves que el missatge no apareix en la safata d'entrada, que està marcat amb l
 
 Crear un filtre per tenir dos professors com importants.
 
-Per crear aquests dos últims filtres hem d'entrar a Crea un filtre, a dins en la primera línia De: hem de posar el correu dels dos docents, jo posaré el coreu de la meva tutora Kari, caridadcastillo@elpuig.xeill.net i l'altre serà el docent d'aplicacions web Rusbèn, rusben@elpuig.xeill.net, entre els dos correus hem de posar OR important. Després hem de fer clic a Crea un filtre i hem d'indicar l'octava opció Marca sempre com a important i l'última opció Aplica també el filtre a 13 converses coincidents. I Per finalitzar cliquem en Crea filtre.
-<img width="2000" height="989" alt="Disseny sense títol (17)" src="https://github.com/user-attachments/assets/662e5170-07ed-4a4b-a649-af101d0d29b7" />
+Per crear aquests dos últims filtres hem d'entrar a Crea un filtre, a dins en la primera línia **De:** hem de posar el correu dels dos docents del meu centre, jo posaré el correu de la meva tutora Kari, i del professor d'aplicacions web Rusbèn, entre els dos correus hem de posar OR important, després hem de fer clic a Crea un filtre. 
+
+<img width="1920" height="1080" alt="Captura de pantalla (54)" src="https://github.com/user-attachments/assets/30f998a4-794b-48f7-9082-07ea42e03451" />
+
+Un cop a dins de Crea un filtre i hem d'assenyalar l'octava opció Marca sempre com a important i l'última opció Aplica també el filtre a 13 converses coincidents. I Per finalitzar cliquem en Crea filtre.
+
+<img width="1920" height="1080" alt="Captura de pantalla (55)" src="https://github.com/user-attachments/assets/c878e202-3e89-4cda-9e6a-bd9378638a45" />
 
 Finalment, hem de crear una resposta automàtica de vacances amb **Estic de vacances**.
 
