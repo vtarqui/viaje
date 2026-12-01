@@ -38,9 +38,11 @@ Un cop creat el filtre s'obrirà llista per escollir que fer amb els correus, he
 
 <img width="1920" height="1080" alt="edited-image" src="https://github.com/user-attachments/assets/709e07de-f20c-4f77-81fa-feb62709a427" />
  
-Proves de què sa creat correctament.
+Amb les marques de color verd amb la paraula **institut** i en l'apartat de la configuració **Filtres i adreces bloquejades**, queda demostrat que sa creat correctament.
 
-<img width="2000" height="839" alt="Disseny sense títol (13)" src="https://github.com/user-attachments/assets/67b80a78-5308-469c-a4f1-d5ad5ed58616" />
+<img width="1920" height="1080" alt="Captura de pantalla (43)" src="https://github.com/user-attachments/assets/7e990bab-76e0-438a-96dc-4f5364b5e513" />
+
+<img width="1920" height="1080" alt="Captura de pantalla (44)" src="https://github.com/user-attachments/assets/d03d7e7a-a6fc-4b49-a5e2-e706277fa47f" />
 
 Filtre: publicitat
 
