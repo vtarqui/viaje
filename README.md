@@ -62,7 +62,7 @@ Amb l'etiqueta creada lla podem crear el filtre, hem de fer clic a les barres al
 
 Aquesta part és important perquè canvia respecte al primer filtre, primer hem d'indicar la primera casella Omet de la safata d'entrada (Arxiva-ho), això saltarà la safata d'entrada després hem de marcar l'opció Aplica l'etiqueta i hem d'afegir l'etiqueta promocions i per últim hem de fer clic a Crea un filtre.
  
-<img width="1997" height="1010" alt="Disseny sense títol (15)" src="https://github.com/user-attachments/assets/15e619d5-41d3-4c1e-8954-03870eaa0b28" />
+<img width="1920" height="1080" alt="Captura de pantalla (51)" src="https://github.com/user-attachments/assets/ff82c5fc-1d2a-4a9a-accd-ff8fa3923288" />
 
 Proves de què sa creat correctament.
 
