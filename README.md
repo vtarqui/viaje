@@ -109,9 +109,9 @@ Si no marquem "omet la safata d'entrada", el correu s'etiquetarà igualment com 
 
 Primer hem de confirmar que IMAP està activat, per això hem d'entrar a Gmail, a dins anem a configuracions aquí hem d'entrar a mostra tota la configuració i per últim hem d'accedir a **Reenviament i POP/IMAP**.
 
-En aquesta part podem observar que no es pot activar l'accés IMAP perquè lla ve activat per defecte i l'administrador no permet fer canvis.
+En aquesta part podem observar que no es pot activar l'accés IMAP perquè lla ve activat per defecte i l'administrador permet fer canvis, però avisa que pot ser perillós.
 
-<img width="2000" height="1012" alt="Disseny sense títol (21)" src="https://github.com/user-attachments/assets/1706e8d8-f794-4548-ba57-e7ad4856a786" />
+<img width="1920" height="1080" alt="Captura de pantalla (58)" src="https://github.com/user-attachments/assets/7c1a0f2d-5cd0-456c-81f4-8ef0e9399b24" />
 
 Ara hem de crear la taula amb els paràmetres de cada servei. 
 
