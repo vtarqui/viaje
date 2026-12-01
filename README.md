@@ -20,6 +20,10 @@
 
 Per crear la plantilla primer hem d'accedir al nostre comte de Gmail a l'ordinador, hem d'entrar a baix a l'esquerra fins a trobar l'apartat Etiquetes, has de fer clic al símbol + que apareix al costat d'etiquetes, s'obrirà un quadre aquí hem de posar el nom de l'etiqueta, institut i per últim cliquem en crear per acabar.
 
+<img width="1920" height="1080" alt="Captura de pantalla (48)" src="https://github.com/user-attachments/assets/38827974-e0c1-487d-a913-bc8742725494" />
+
+<img width="1920" height="1080" alt="Captura de pantalla (49)" src="https://github.com/user-attachments/assets/e92299e6-5250-44d9-946a-4eb9e8088bc0" />
+
 Hi ha un apartat a baix del nom de l'etiqueta que ens permet situar on volem crear l'etiqueta, és molt útil per organitzar la safata d'entrada.
 
 <img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 11-39-07" src="https://github.com/user-attachments/assets/3db9b7d2-133c-4bb5-8c98-37ecfca27262" />
