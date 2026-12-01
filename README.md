@@ -52,6 +52,8 @@ Filtre: **publicitat**
 
 Per poder crear el filtre **publicitat** primer hem de crear l'etiqueta **promocions**. Hem de seguir els mateixos passos que vam seguir per crear l'etiqueta institut.
 
+<img width="1920" height="1080" alt="Captura de pantalla (47)" src="https://github.com/user-attachments/assets/10b2dc2a-342c-461c-8eb2-3de0850062c2" />
+
 <img width="1920" height="1080" alt="Captura de pantalla (45)" src="https://github.com/user-attachments/assets/1ecfe55e-42d9-462b-9bf5-8192fe431617" />
 
 Amb l'etiqueta creada lla podem crear el filtre, hem de fer clic a les barres al final de la barra de la safata d'entrada i hem de posar publicitat en Conté les paraules i per últim clica en Crea un filtre.
