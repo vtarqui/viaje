@@ -58,7 +58,7 @@ Per poder crear el filtre **publicitat** primer hem de crear l'etiqueta **promoc
 
 Amb l'etiqueta creada lla podem crear el filtre, hem de fer clic a les barres al final de la barra de la safata d'entrada i hem de posar publicitat en Conté les paraules i per últim clica en Crea un filtre.
 
-<img width="2000" height="1123" alt="Disseny sense títol (14)" src="https://github.com/user-attachments/assets/56f80317-3653-4d16-a3bc-7ae11bcf1f78" />
+<img width="1920" height="1080" alt="Captura de pantalla (50)" src="https://github.com/user-attachments/assets/8fdef691-2db6-4ee5-a2c5-66b053151015" />
 
 Aquesta part és important perquè canvia respecte al primer filtre, primer hem d'indicar la primera casella Omet de la safata d'entrada (Arxiva-ho), això saltarà la safata d'entrada després hem de marcar l'opció Aplica l'etiqueta i hem d'afegir l'etiqueta promocions i per últim hem de fer clic a Crea un filtre.
  
