@@ -76,23 +76,21 @@ Per crear aquests dos últims filtres hem d'entrar a Crea un filtre, a dins en l
 
 <img width="1920" height="1080" alt="Captura de pantalla (54)" src="https://github.com/user-attachments/assets/30f998a4-794b-48f7-9082-07ea42e03451" />
 
-Un cop a dins de Crea un filtre i hem d'assenyalar l'octava opció Marca sempre com a important i l'última opció Aplica també el filtre a 13 converses coincidents. I Per finalitzar cliquem en Crea filtre.
+Un cop a dins de Crea un filtre i hem d'assenyalar l'octava opció Marca sempre com a important i l'última opció Aplica també el filtre a 15 converses coincidents. I Per finalitzar cliquem en Crea filtre.
 
 <img width="1920" height="1080" alt="Captura de pantalla (55)" src="https://github.com/user-attachments/assets/c878e202-3e89-4cda-9e6a-bd9378638a45" />
 
 Finalment, hem de crear una resposta automàtica de vacances amb **Estic de vacances**.
 
-Per començar en Gmail hem d'entrar a la roda dentada, i clica en mostra tota la configuració. A dins hem d'entrar a la pestanya General, a dins hem de baixar fins a trobar l'apartat Resposta automàtica: Aquí hem de marcar l'opció Resposta automàtica activada i en el quadre gran on posa Missatge hem de posar Estic de vacances! Finalment, baixem a baix i fem clic en Desa els canvis.
+Per començar en Gmail hem d'entrar a la roda dentada i clica en mostra tota la configuració. A dins hem d'entrar a la pestanya General, un cop aquí hem de baixar fins a trobar l'apartat Resposta automàtica: Aquí hem de marcar l'opció Resposta automàtica activada i en el quadre gran on posa Missatge hem de posar Estic de vacances!. Finalment baixem a baix i fem clic en Desa els canvis.
 
-<img width="2000" height="1000" alt="Disseny sense títol (19)" src="https://github.com/user-attachments/assets/69c399ac-4e9c-4743-9f16-ab62b4ad3da6" />
+<img width="1920" height="1080" alt="Captura de pantalla (56)" src="https://github.com/user-attachments/assets/e6b27618-afa6-4017-bb15-3b1ae06eabee" />
 
-Proves de què funciona.
+Proves de què sa configurat correctament.
 
-<img width="1874" height="952" alt="Captura de pantalla 2026-11-22 193237" src="https://github.com/user-attachments/assets/52156eaa-120b-405f-a5d8-b9480e3d6226" />
+<img width="1920" height="1080" alt="Captura de pantalla (57)" src="https://github.com/user-attachments/assets/fc39367d-b00d-49f7-8a76-d769ff8e076c" />
 
-# Correu electrònic
-
-## Taula de proves
+## Taula de proves dels filtres.
 
 | Filtre | Què envies | Què esperes que passi | Quin ha sigut el resultat |
 |---|---|---|---|
