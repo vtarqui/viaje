@@ -44,11 +44,11 @@ Amb les marques de color verd amb la paraula **institut** i en l'apartat de la c
 
 <img width="1920" height="1080" alt="Captura de pantalla (44)" src="https://github.com/user-attachments/assets/d03d7e7a-a6fc-4b49-a5e2-e706277fa47f" />
 
-Filtre: publicitat
+Filtre: **publicitat**
 
-Per poder crear el filtre publicitat primer hem de crear l'etiqueta promocions. Hem de seguir els mateixos passos que amb l'etiqueta institut.
+Per poder crear el filtre **publicitat** primer hem de crear l'etiqueta **promocions**. Hem de seguir els mateixos passos que vam seguir per crear l'etiqueta institut.
 
-<img width="1876" height="953" alt="Captura de pantalla 2026-11-22 172113" src="https://github.com/user-attachments/assets/f448f073-3343-4b39-b452-7dc66c85a4f5" />
+<img width="1920" height="1080" alt="Captura de pantalla (45)" src="https://github.com/user-attachments/assets/1ecfe55e-42d9-462b-9bf5-8192fe431617" />
 
 Amb l'etiqueta creada lla podem crear el filtre, hem de fer clic a les barres al final de la barra de la safata d'entrada i hem de posar publicitat en Conté les paraules i per últim clica en Crea un filtre.
 
