@@ -64,9 +64,11 @@ Aquesta part és important perquè canvia respecte al primer filtre, primer hem 
  
 <img width="1920" height="1080" alt="Captura de pantalla (51)" src="https://github.com/user-attachments/assets/ff82c5fc-1d2a-4a9a-accd-ff8fa3923288" />
 
-Proves de què sa creat correctament.
+Proves que el missatge no apareix en la safata d'entrada, que està marcat amb l'etiqueta promocions i apareix en configuració de Filtres i adreces bloquejades. Això demostra que sa creat correctament.
 
-<img width="2000" height="650" alt="Disseny sense títol (20)" src="https://github.com/user-attachments/assets/480d757d-ef0a-4c9b-9ec6-05847d2bdc87" />
+<img width="1920" height="1080" alt="Captura de pantalla (52)" src="https://github.com/user-attachments/assets/d7f93fd2-301b-486a-b67c-c9f28e5db308" />
+
+<img width="1920" height="1080" alt="Captura de pantalla (53)" src="https://github.com/user-attachments/assets/b766b19e-68aa-4926-a52e-71f6918a1981" />
 
 Crear un filtre per tenir dos professors com importants.
 
