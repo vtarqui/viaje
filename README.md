@@ -125,8 +125,8 @@ Ara hem de crear la taula amb els paràmetres de cada servei.
 
 | SERVEI | SERVIDOR | PORT | XIFRATGE |
 |---|---|---|---|
-| Entrada IMAP | imap.gmail.com | 993 | SSL/TLS |
-| Sortida SMTP | smtp.gmail.com | 465 o 587 | SSL/TLS o STARTTLS |
+| Entrada IMAP | ://gmail.com | 993 | SSL/TLS |
+| Sortida SMTP | ://gmail.com | 465 o 587 | SSL/TLS o STARTTLS |
 
 ## Diferència d'entre IMAP i POP3.
 
