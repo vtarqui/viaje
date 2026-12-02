@@ -129,6 +129,13 @@ Ara hem de crear la taula amb els paràmetres de cada servei.
 | Entrada IMAP | imap.gmail.com | 993 | SSL/TLS |
 | Sortida SMTP | smtp.gmail.com | 465 o 587 | SSL/TLS o STARTTLS |
 
+## Diferència d'entre IMAP i POP3.
+
+**IMAP:** Sincronitza els correus directament amb el servidor en temps real, si llegeixes, mous o borres el correu des de l'ordinador, el canvi és veure reflectit a l'instant al mòbil i qualsevol altre dispositiu, ja que el missatge es resguarda al servidor.
+
+**POP3:** Descarrega els correus des del servidor a un únic dispositiu i per defecte són esborrades del servidor. Això provoca que no es pugui consultar el mateix correu fàcilment des de diversos dispositius alhora. 
+
+<img width="640" height="480" alt="sddefault" src="https://github.com/user-attachments/assets/57e53a6e-3e19-4a11-a25a-9d54bb5e5ee7" />
 
 **2.2. Prova que funciona correctament el missatge entre dos correus diferents**.
 
@@ -435,4 +442,5 @@ Un cop a dins de **Gestiona el teu Compte de Google**, hem d'anar a l'apartat **
 
 He triat l'opció d'accés restringit compartir el full únicament amb el professor amb permís de lectura i només podran accedir els companys de l'organització Institut Puig Castella, ja que d'aquesta forma garantim la privacitat de les dades del pressupost i evitem persones no desitjades al repositori de GitHub.
 
-<img width="1920" height="1080" alt="Captura de pantalla (67)" src="https://github.com/user-attachments/assets/5eda57b8-21b3-47be-bf64-c5ddd80eea2d" />
+<img width="1920" height="1080" alt="Captura de pantalla (69)" src="https://github.com/user-attachments/assets/847b3380-d24b-4b13-9b27-3cc55223f560" />
+
