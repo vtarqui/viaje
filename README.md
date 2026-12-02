@@ -10,7 +10,9 @@
 ### **Fase 1 el correu**
 
 **1.1. Fes una llista de sis eines de Google amb propòsit públic.**
+
 ---
+
 | Eina | Propòsit | Públic objectiu |
 | :---: | :--- | :--- |
 | **Drive**<br><img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Google_Drive_icon_%282020%29.svg" width="32"> | Actua com un servei públic d'emmagatzematge en el núvol que permet guardar, organitzar, sincronitzar i compartir arxius des de qualsevol dispositiu amb connexió a internet. Només compta amb 15 GB gratuïts; si vols més espai has de pagar o esborrar arxius per tenir més espai. | Qualsevol persona que vulgui guardar material en el núvol (és gratuït i molt pràctic per a l'ús educatiu i corporatiu per a empreses petites). |
