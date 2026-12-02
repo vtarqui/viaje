@@ -33,7 +33,6 @@ Per crear la plantilla primer hem d'accedir al nostre comte de Gmail a l'ordinad
 
 Hi ha un apartat a baix del nom de l'etiqueta que ens permet situar on volem crear l'etiqueta, és molt útil per organitzar la safata d'entrada.
 
-<br>
 
 <img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 11-39-07" src="https://github.com/user-attachments/assets/3db9b7d2-133c-4bb5-8c98-37ecfca27262" />
 
