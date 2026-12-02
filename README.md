@@ -11,7 +11,7 @@
 
 **1.1. Fes una llista de sis eines de Google amb propòsit públic.**
 
----
+<br>
 
 | Eina | Propòsit | Públic objectiu |
 | :---: | :--- | :--- |
