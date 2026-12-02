@@ -405,13 +405,13 @@ Un cop a dins de **Gestiona el teu Compte de Google**, hem d'anar a l'apartat **
 
 | ID | Apartat | Què s'ha provat | Com s'ha fet | Resultat | Estat |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| 1 | Ruta | Crear el calendari i els 7 dies del viatge | Fet a `CALENDARI_VICTOR_DAVID_TARQUI_CALLE` del 30/11/2026 al 06/12/2026 | Surten tots els dies ben posats per Bolívia | OK |
-| 2 | Ruta | Revisar lloc, hora i descripció del dia 1 | Mirat *"Primer dia, arribem a Bolívia la Paz"* (9:00-17:30) amb ubicació i horari | Es veu bé el lloc, el mapa i el que toca cada hora | OK |
-| 3 | Repetició | Fer un esdeveniment repetit amb fi | *"Revisar la maleta."* de 8:00 a 8:30 repetit fins al 6 de desembre de 2026 | Es repeteix al calendari i para el 6 de desembre | OK |
-| 4 | Convidat | Convidar el company a l'inici del viatge | Afegit `dperezp@elpuig.xeill.net` a *"Primer dia, arribem a Bolívia la Paz"* | Li arriba la invitació i li surt al seu calendari | OK |
-| 5 | Convidat | Que el company respongui la invitació | El company entra a l'esdeveniment i marca que sí que ve | Em surt la resposta confirmada | OK |
-| 6 | Recordatori | Posar avís el dia abans de sortir | Afegida notificació d'**1 dia abans** a *"Revisar la maleta."* | Surt la campana amb l'avís d'1 dia abans | OK |
-| 7 | Tasques | Crear les 3 tasques amb data | Fetes a Tasks: comprar bitllets (28/11), allotjament (28/11) i maleta (29/11) | Apareixen a la barra lateral amb la seva data | OK |
-| 8 | Permisos | Compartir el calendari amb el company | Compartit `CALENDARI_VICTOR_DAVID_TARQUI_CALLE` amb `dperezp@elpuig.xeill.net` | Surt a la llista de compartits i el pot obrir | OK |
-| 9 | Permisos | Donar permís per veure detalls | Posat l'accés per veure tots els detalls i fer canvis | Pot veure tota la informació dels dies del viatge | OK |
-| 10 | Ruta | Comprovar mapa i full del pressupost | Enllaç de Google My Maps i full de càlcul compartit per veure | S'obren tots dos sense problemes de permisos | OK |
+| 1 | Ruta | Crear el calendari i els 7 dies del viatge | Fet a `CALENDARI_VICTOR_DAVID_TARQUI_CALLE` del 30/11/2026 al 06/12/2026 | Surten tots els dies ben posats per Bolívia | Correcte |
+| 2 | Ruta | Revisar lloc, hora i descripció del dia 1 | Mirat *"Primer dia, arribem a Bolívia la Paz"* (9:00-17:30) amb ubicació i horari | Es veu bé el lloc, el mapa i el que toca cada hora | Correcte |
+| 3 | Repetició | Fer un esdeveniment repetit amb fi | *"Revisar la maleta."* de 8:00 a 8:30 repetit fins al 6 de desembre de 2026 | Es repeteix al calendari i para el 6 de desembre | Correcte |
+| 4 | Convidat | Convidar el company a l'inici del viatge | Afegit `dperezp@elpuig.xeill.net` a *"Primer dia, arribem a Bolívia la Paz"* | Li arriba la invitació i li surt al seu calendari | Correcte |
+| 5 | Convidat | Que el company respongui la invitació | El company entra a l'esdeveniment i marca que sí que ve | Em surt la resposta confirmada | Correcte |
+| 6 | Recordatori | Posar avís el dia abans de sortir | Afegida notificació d'**1 dia abans** a *"Revisar la maleta."* | Surt la campana amb l'avís d'1 dia abans | Correcte |
+| 7 | Tasques | Crear les 3 tasques amb data | Fetes a Tasks: comprar bitllets (28/11), allotjament (28/11) i maleta (29/11) | Apareixen a la barra lateral amb la seva data | Correcte |
+| 8 | Permisos | Compartir el calendari amb el company | Compartit `CALENDARI_VICTOR_DAVID_TARQUI_CALLE` amb `dperezp@elpuig.xeill.net` | Surt a la llista de compartits i el pot obrir | Correcte |
+| 9 | Permisos | Donar permís per veure detalls | Posat l'accés per veure tots els detalls i fer canvis | Pot veure tota la informació dels dies del viatge | Correcte |
+| 10 | Ruta | Comprovar mapa i full del pressupost | Enllaç de Google My Maps i full de càlcul compartit per veure | S'obren tots dos sense problemes de permisos | Correcte |
