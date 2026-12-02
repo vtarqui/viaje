@@ -145,7 +145,7 @@ Ara hem de comprovar en la nostra bandeja d'entrada del Puig Castellar i comprov
 
 Per accedir a aquesta part hem d'accedir al missatge rebut i prenem els tres punts de la capçalera, aquí tria l'opció **Mostra l'original**, sobrira una pàgina amb les dades del missatge.
 
-<img width="2000" height="1004" alt="Disseny sense títol (23)" src="https://github.com/user-attachments/assets/81f42542-8e9a-4c12-8fa3-2ef0e7c6ba94" />
+<img width="1920" height="1080" alt="Captura de pantalla (62)" src="https://github.com/user-attachments/assets/415acc25-dd2c-4eb4-8cea-8977f362c21c" />
 
 A dins de missatge original podem observar que:
 
@@ -157,7 +157,7 @@ DMARC: té PASS
 
 Imatge que reafirma les dades:
 
-<img width="2000" height="564" alt="Disseny sense títol (24)" src="https://github.com/user-attachments/assets/12d7c49c-c080-44ac-848a-ec90a40b5c88" />
+<img width="1920" height="1080" alt="Captura de pantalla (63)" src="https://github.com/user-attachments/assets/601ad32b-44a9-4e81-acc9-3e8dfb035aec" />
 
 **2.5. Finalment hem de localitzar les línies **Received**.
 
