@@ -232,6 +232,8 @@ Finalment, he creat una taula amb 6 files, amb què proves, com, que esperes i q
 
 **3.2. Calculem el pressupost del transport, allotjament, menjar i total.**
 
+El més important de la taula és la funció **IF**, ens dirà si estem dins del pressupost o també si hem passat del pressupost límit: **=IF(F9<=1500; "Dins del pressupost"; "T'has passat")**.  
+
 <img width="1920" height="1080" alt="Captura de pantalla (66)" src="https://github.com/user-attachments/assets/5b4a381e-d3fe-4dab-ae0a-333fb8feb975" />
 
 **3.3. Compartim el full amb el professorat amb el permís de veure.**
