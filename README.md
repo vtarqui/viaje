@@ -98,12 +98,13 @@ Proves de què sa configurat correctament.
 
 ## Taula de proves dels filtres.
 
-| Filtre | Què envies | Què esperes que passi | Quin ha sigut el resultat |
+
+| Filtre | Què envies | Què esperes que passi | Què ha sigut el resultat |
 |---|---|---|---|
-| puig | Un correu a mi mateix amb la paraula "puig" a l'assumpte. | Que entri a la safata i se li posi l'etiqueta verda. | Funciona bé, els missatges amb puig tenen l'etiqueta verda. |
-| publicitat | Un correu a mi mateix amb la paraula "publicitat". | Que no surti a la safata d'entrada i vagi directament a promocions. | Funciona bé, els missatges amb la paraula publicitat no surten a la safata d'entrada i surten marcats amb l'etiqueta promoció. |
-| professors | Correus enviats per Cari i en Ruben. | Que es marquin sols com importants. | Funciona bé, s'han marcat tots els missatges com a importants. |
-| Resposta vacances | Un correu enviat d'un altre compte amb la resposta "Estic de vacances!". | Que respongui sol amb "Estic de vacances!". | Funciona bé, el remitent ha rebut la resposta automàticament. |
+| puig | Correu con "puig" en el asunto. | Entrar a la bandeja con etiqueta verde. | Funciona, se marca con etiqueta verde. |
+| publicitat | Correu con "publicitat". | No sale en bandeja, va a promociones. | Funciona, va a promociones con etiqueta. |
+| professors | Correos de Cari y Ruben. | Marcarse solos como importantes. | Funciona, se marcan como importantes. |
+| Resposta vacances | Correu con "Estic de vacances!". | Respuesta automática activada. | Funciona, el remitente recibe la respuesta. |
 
 ## Què passa amb el filtre de "publicitat" si deixessis de marcar "omet la safata d'entrada" i per què?
 
