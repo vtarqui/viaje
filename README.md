@@ -232,6 +232,8 @@ Finalment, he creat una taula amb 6 files, amb què proves, com, que esperes i q
 
 **3.2. Calculem el pressupost del transport, allotjament, menjar i total.**
 
+<img width="1920" height="1080" alt="Captura de pantalla (66)" src="https://github.com/user-attachments/assets/5b4a381e-d3fe-4dab-ae0a-333fb8feb975" />
+
 **3.3. Compartim el full amb el professorat amb el permís de veure.**
 
 Proves que sa realitzat correctament l'esdeveniment.
