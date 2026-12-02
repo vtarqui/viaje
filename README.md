@@ -131,15 +131,15 @@ Primer hem d'obrir dos comtes de Gmail diferents una d'aquestes ha de ser la nos
 
 Segona, des de la primera conta personal hem d'enviar un missatge a la segona compte amb la paraula **puig** per activar el filtre.
 
-<img width="1874" height="947" alt="Captura de pantalla 2026-11-23 215121" src="https://github.com/user-attachments/assets/6eede067-5c39-4b92-bf85-fe10917b227a" />
+<img width="1920" height="1080" alt="Captura de pantalla (59)" src="https://github.com/user-attachments/assets/b1f8e575-9a8f-413d-a087-09ab4f918453" />
 
 Ara hem de comprovar en la nostra bandeja d'entrada del Puig Castellar i comprovar que apareix l'etiqueta **puig**.
 
-<img width="1872" height="952" alt="Captura de pantalla 2026-11-23 215619" src="https://github.com/user-attachments/assets/e03336b9-8ad4-4790-b391-4d6eb1776951" />
+<img width="1920" height="1080" alt="Captura de pantalla (60)" src="https://github.com/user-attachments/assets/e8798a04-317b-45c7-8cf7-264b2b2c1765" />
 
 **2.3. Finalment, des de la segona sessió hem de respondre al missatge per comprovar que arriba correctament al compte de Gmail personal.**
 
-<img width="1874" height="955" alt="Captura de pantalla 2026-11-23 220211" src="https://github.com/user-attachments/assets/5bf3786f-7a92-47e3-8862-d3771d83e3cf" />
+<img width="1920" height="1080" alt="Captura de pantalla (61)" src="https://github.com/user-attachments/assets/a0f58454-7810-4a84-b6c6-dba12fa9aede" />
 
 **2.4. En el missatge original que diuen SPF, DKIM i MARCK.**
 
