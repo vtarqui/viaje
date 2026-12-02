@@ -161,9 +161,9 @@ Imatge que reafirma les dades:
 
 **2.5. Finalment hem de localitzar les línies **Received**.
 
-Aquest apartat és situat de sobte del Missatge original, hi ha moltes línies de text, però nosaltres només hem de fixar-nos en les línies 2, 13 i 16. 
+Aquest apartat és situat de sobte del Missatge original, hi ha moltes línies de text, però nosaltres només hem de fixar-nos en les línies 2,3 i 4. 
 
-<img width="2000" height="1018" alt="Disseny sense títol (27)" src="https://github.com/user-attachments/assets/f91effb4-21ef-43b8-9daa-5bab4fe3a485" />
+<img width="1672" height="941" alt="Cabeceras originales con flechas rojas" src="https://github.com/user-attachments/assets/af31c3f5-57e6-458c-b2ff-b9528250f469" />
 
 En la imatge es pot observar que el missatge ha passat per 3 servidors:
 
@@ -220,7 +220,8 @@ Finalment, he creat una taula amb 6 files, amb què proves, com, que esperes i q
 | **Dia 7** | Oruro | **La Paz** | Vehicle de quatre rodes | Retorn al punt d'origen i comiat del viatge |
 
 
-<img width="1920" height="1080" alt="Captura de pantalla (4)" src="https://github.com/user-attachments/assets/748f3b6f-f8dc-449f-b68e-b971384aae40" />
+<img width="1920" height="1080" alt="Captura de pantalla (65)" src="https://github.com/user-attachments/assets/952c747f-afd0-47c7-bc3b-7f5122c0eb33" />
+
 
 **Enllaç del recorregut:** https://www.google.com/maps/d/edit?mid=1CmqgrHESHjdtr6jto50rnuv89pIQLg8&usp=sharing
 
