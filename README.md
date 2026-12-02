@@ -283,8 +283,7 @@ He afegit un esdevenimet per cada dia, amb lloc, descripció i activitat.
 <img width="1920" height="1080" alt="Captura de pantalla (18)" src="https://github.com/user-attachments/assets/b665433c-6917-4ece-8450-f203db832278" />
 
 **Dia 7:** 
-<img width="1920" height="1080" alt="Captura de pantalla (19)" src="https://github.com/user-attachments/as
- sets/92865e8b-271c-4bc2-82fc-87af17deb119" />
+<img width="1920" height="1080" alt="Captura de pantalla (19)" src="https://github.com/user-attachments/assets/92865e8b-271c-4bc2-82fc-87af17deb119" />
 
 **3.5. Demostra les prestacions:** 
 
