@@ -240,7 +240,7 @@ El més important de la taula és la funció **IF**, ens dirà si estem dins del
 
 Proves que sa realitzat correctament l'esdeveniment.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0b02ffed-1229-458c-9a52-02901e9f0747" />
+<img width="1920" height="1080" alt="Captura de pantalla (68)" src="https://github.com/user-attachments/assets/34861fa4-8c54-4fe0-8e08-d5a82301b9db" />
 
 **Enllaç del full del pressupost:** https://docs.google.com/spreadsheets/d/1mWtmCJXpSgPcft2rmcrDCdtVrSJF02MflOvsN7IwMf0/edit?usp=sharing
 
@@ -424,3 +424,15 @@ Un cop a dins de **Gestiona el teu Compte de Google**, hem d'anar a l'apartat **
 | 8 | Permisos | Compartir el calendari amb el company | Compartit `CALENDARI_VICTOR_DAVID_TARQUI_CALLE` amb `dperezp@elpuig.xeill.net` | Surt a la llista de compartits i el pot obrir | Correcte |
 | 9 | Permisos | Donar permís per veure detalls | Posat l'accés per veure tots els detalls i fer canvis | Pot veure tota la informació dels dies del viatge | Correcte |
 | 10 | Ruta | Comprovar mapa i full del pressupost | Enllaç de Google My Maps i full de càlcul compartit per veure | S'obren tots dos sense problemes de permisos | Correcte |
+
+**Respon al README.md: quina diferència hi ha entre compartir el full amb «qualsevol que tingui l'enllaç» i amb persones concretes, i quina has triat i per què?**
+
+**Qualsevol que tingui l'enllaç:** permet qualsevol persona que rebi l'URL pugui obrir el full de càlcul sense cap necessitat d'iniciar sessió amb un compte de Google, és més còmoda i ràpida de compartir, però és molt menys segura perquè si l'enllaç es comparteix o es filtra a altres persones, tothom el podrà veure.  
+
+**Accés restringit:** Només poden accedir els comptes de correu electrònic que s'han afegit manualment a la llista de permisos. Aquesta sí que ofereix molta seguretat i control sobre qui consulta o edita la informació.
+
+**Quina opció he triat i per què?**
+
+He triat l'opció d'accés restringit compartir el full únicament amb el professor amb permís de lectura i només podran accedir els companys de l'organització Institut Puig Castella, ja que d'aquesta forma garantim la privacitat de les dades del pressupost i evitem persones no desitjades al repositori de GitHub.
+
+<img width="1920" height="1080" alt="Captura de pantalla (67)" src="https://github.com/user-attachments/assets/5eda57b8-21b3-47be-bf64-c5ddd80eea2d" />
