@@ -118,12 +118,13 @@ En aquesta part podem observar que no es pot activar l'accés IMAP perquè lla v
 
 Ara hem de crear la taula amb els paràmetres de cada servei. 
 
-## Taula dels paràmetres de cada servei
+## Taula dels paràmetres de cada servei.
 
-| SERVEI       | SERVIDOR       | PORT       | XIFRATGE          |
-|--------------|----------------|------------|-------------------|
-| Entrada IMAP | imap.gmail.com | 993        | SSL/TLS           |
-| Sortida SMTP | smtp.gmail.com | 465 o 587  | SSL/TLS o STARTTLS |
+| SERVEI | SERVIDOR | PORT | XIFRATGE |
+|---|---|---|---|
+| Entrada IMAP | imap.gmail.com | 993 | SSL/TLS |
+| Sortida SMTP | smtp.gmail.com | 465 o 587 | SSL/TLS o STARTTLS |
+
 
 **2.2. Prova que funciona correctament el missatge entre dos correus diferents**.
 
@@ -242,25 +243,25 @@ Proves que sa realitzat correctament l'esdeveniment.
 
 He afegit un esdevenimet per cada dia, amb lloc, descripció i activitat.
 
-Dia 1:
+**Dia 1:**
 <img width="1920" height="1080" alt="Captura de pantalla (13)" src="https://github.com/user-attachments/assets/731c441f-fefc-4a80-8f48-a9764e7495bb" />
 
-Dia 2:
+**Dia 2:**
 <img width="1920" height="1080" alt="Captura de pantalla (14)" src="https://github.com/user-attachments/assets/dca604ba-300e-4d1b-9e5f-f8756570a9cf" />
 
-Dia 3: 
+**Dia 3:** 
 <img width="1920" height="1080" alt="Captura de pantalla (15)" src="https://github.com/user-attachments/assets/0391c4f0-eaca-4263-a885-62a7320add99" />
 
-Dia 4:
+**Dia 4:**
 <img width="1920" height="1080" alt="Captura de pantalla (16)" src="https://github.com/user-attachments/assets/3dfca629-552c-436f-9b49-0ba5700793d9" />
 
-Dia 5: 
+**Dia 5:** 
 <img width="1920" height="1080" alt="Captura de pantalla (17)" src="https://github.com/user-attachments/assets/61de9899-9153-4ae7-ad5b-115fbd17f226" />
 
-Dia 6:
+**Dia 6:**
 <img width="1920" height="1080" alt="Captura de pantalla (18)" src="https://github.com/user-attachments/assets/b665433c-6917-4ece-8450-f203db832278" />
 
-Dia 7: 
+**Dia 7:** 
 <img width="1920" height="1080" alt="Captura de pantalla (19)" src="https://github.com/user-attachments/assets/92865e8b-271c-4bc2-82fc-87af17deb119" />
 
 **3.5. Demostra les prestacions:** 
@@ -333,15 +334,15 @@ Podem situar l'aparta per crear tasques a la barra a la dreta amb el nom Tasks.
 
 En el panel obert hem de fer clic sobre + Afegeix una tasca tres cops i posar el seguent en cada taula:
 
-Tasca 1: 
+**Tasca 1:** 
 · Comprar els bitllets. 
 · 28 de novembre de 2026.
 
-Tasca 2: 
+**Tasca 2:** 
 · Reservar l'allotjament.
 · 28 de novembre de 2026.
 
-Tasca 3:
+**Tasca 3:**
 · Fer la maleta. 
 · 29 de novembre de 2026.
 
