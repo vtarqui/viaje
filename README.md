@@ -425,7 +425,7 @@ Un cop a dins de **Gestiona el teu Compte de Google**, hem d'anar a l'apartat **
 | 9 | Permisos | Donar permís per veure detalls | Posat l'accés per veure tots els detalls i fer canvis | Pot veure tota la informació dels dies del viatge | Correcte |
 | 10 | Ruta | Comprovar mapa i full del pressupost | Enllaç de Google My Maps i full de càlcul compartit per veure | S'obren tots dos sense problemes de permisos | Correcte |
 
-#**Respon al README.md: quina diferència hi ha entre compartir el full amb «qualsevol que tingui l'enllaç» i amb persones concretes, i quina has triat i per què?**
+### **Respon al README.md: quina diferència hi ha entre compartir el full amb «qualsevol que tingui l'enllaç» i amb persones concretes, i quina has triat i per què?**
 
 **Qualsevol que tingui l'enllaç:** permet qualsevol persona que rebi l'URL pugui obrir el full de càlcul sense cap necessitat d'iniciar sessió amb un compte de Google, és més còmoda i ràpida de compartir, però és molt menys segura perquè si l'enllaç es comparteix o es filtra a altres persones, tothom el podrà veure.  
 
