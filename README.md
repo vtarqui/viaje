@@ -11,7 +11,6 @@
 
 **1.1. Fes una llista de sis eines de Google amb propòsit públic.**
 
-<br>
 
 | Eina | Propòsit | Públic objectiu |
 | :---: | :--- | :--- |
@@ -243,6 +242,13 @@ El més important de la taula és la funció **IF**, ens dirà si estem dins del
 
 <img width="1920" height="1080" alt="Captura de pantalla (66)" src="https://github.com/user-attachments/assets/5b4a381e-d3fe-4dab-ae0a-333fb8feb975" />
 
+## **Como funciona la funció IF?**
+
+La formula **=IF(F9<=1500; "Dins del pressupost"; "T'has passat")** es divideix en tres parts:
+1. **Condició (F9<1500):** Comprova si el való de la cel·la del pressupost total F9 és menor o igual a 1.500 €.  
+2. **Valor si és cert ("Dins del pressupost"):** Si la condició es compleix significa que no superem el 1.500 €, i la cel·la mostrarà aquest text.   
+3. **Valor si és fals ("T'has passat"):** Si la condició no compleix el cost total i supera els 1.500 €, la cel·la mostra aquest avís.   
+
 **3.3. Compartim el full amb el professorat amb el permís de veure.**
 
 Proves que sa realitzat correctament l'esdeveniment.
@@ -277,7 +283,8 @@ He afegit un esdevenimet per cada dia, amb lloc, descripció i activitat.
 <img width="1920" height="1080" alt="Captura de pantalla (18)" src="https://github.com/user-attachments/assets/b665433c-6917-4ece-8450-f203db832278" />
 
 **Dia 7:** 
-<img width="1920" height="1080" alt="Captura de pantalla (19)" src="https://github.com/user-attachments/assets/92865e8b-271c-4bc2-82fc-87af17deb119" />
+<img width="1920" height="1080" alt="Captura de pantalla (19)" src="https://github.com/user-attachments/as
+ sets/92865e8b-271c-4bc2-82fc-87af17deb119" />
 
 **3.5. Demostra les prestacions:** 
 
