@@ -493,6 +493,10 @@ I lla estaria entregat correctament amb els canvis que demanava.
 
 <img width="1920" height="1080" alt="Captura de pantalla (38)" src="https://github.com/user-attachments/assets/bfa07a57-16c1-4d1b-8b62-e682c204254d" />
 
+## **Quin permís has donat al company i per què no n'has donat un altre?**
+
+Al meu company li he posat el permís de **Veure tots els detalls de l'esdeveniment** perquè així pot mirar tot l'itinerari del viatge, les hores i els llocs on anem cada dia. No li he donat el permís de *Fer canvis* ni d'*Administrar l'ús compartit* perquè no vull que es pugui modificar o esborrar cap esdeveniment del calendari per error.
+
 ### **Fase 4: Permisos i proves**
 
 **4.1. Comprovació de qui té accés i permisos al full de càlcul, i treure els permisos que no calguin.**  
