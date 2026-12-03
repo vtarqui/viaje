@@ -288,10 +288,15 @@ Arribada a La Paz:
 
 
 09:00 - 10:30: Arribada a l'Aeroport Internacional, trasllat en vehicle al centre de La Paz.
+
 10:30 - 12:00: Aclimatació suau i passeig per la Plaça Murillo, Catedral i centre històric.
+
 12:00 - 13:30: Visita al carrer colonial Jaén i al Mercat de les Bruixes.
+
 13:30 - 15:00: Dinar tradicional lleuger al centre de la ciutat.
+
 15:00 - 17:00: Vistes panoràmiques des del Mirador Killi Killi i recorregut amb el telefèric.
+
 17:00 - 17:30: Per finalitzar el dia anem a un hotel o bungalou.
 
 <img width="1920" height="1080" alt="Captura de pantalla (14)" src="https://github.com/user-attachments/assets/dca604ba-300e-4d1b-9e5f-f8756570a9cf" />
@@ -302,9 +307,13 @@ Arribem al llac Titicaca i a Copacabana.
 
 
 09:00 - 11:30: Ens llevem al matí per viatge en vehicle des de Tiwanaku cap a Copacabana, vorejant el llac Titicaca.
+
 11:30 - 13:30: Visita a la Basílica de la Mare de Déu de Copacabana i passeig pel port.
+
 13:30 - 15:00: Dinar tradicional amb truita fresca del llac Titicaca.
+
 15:00 - 17:00: Pujada al Turó del Calvari per veure les vistes panoràmiques del llac
+
 17:00 - 17:30: Per finalitzar el dia, busquem un lloc on allotjar-nos.
 
 <img width="1920" height="1080" alt="Captura de pantalla (15)" src="https://github.com/user-attachments/assets/0391c4f0-eaca-4263-a885-62a7320add99" />
@@ -315,9 +324,13 @@ Dijous 3, visitem Cochabamba.
 
 
 09:00 - 12:30: Desplaçament cap a Cochabamba i instal·lació a l'allotjament.
+
 12:30 - 14:00: Passeig per la plaça 14 de setembre i el centre històric.
+
 14:00 - 15:30: Dinar típic Cochabamba, Silpancho o piqué Macho.
+
 15:30 - 17:00: Visita al monument del Crist de la Concòrdia i mirador de la ciutat.
+
 17:00 - 17:30: Finalment tornem a l'allotjament per descasar per al pròxim dia.
 
 <img width="1920" height="1080" alt="Captura de pantalla (16)" src="https://github.com/user-attachments/assets/3dfca629-552c-436f-9b49-0ba5700793d9" />
@@ -328,8 +341,11 @@ I arribem a Potosí.
 
 
 09:00 - 11:30: Trasllat cap a Potosí i busquem un lloc on poder allotjar-nos.
+
 11:30 - 13:30: Visita guiada a la Casa Nacional de la Moneda i el centre colonial.
+
 13:30 - 15:00: Dinar tradicional de Potosí.
+
 15:00 - 17:00: Recorregut per l'església de Sant Llorenç i panoràmica del Cerro Rico.
 
 <img width="1920" height="1080" alt="Captura de pantalla (17)" src="https://github.com/user-attachments/assets/61de9899-9153-4ae7-ad5b-115fbd17f226" />
@@ -340,9 +356,13 @@ Ruta cap a Oruro i penúltim dia del viatge.
 
 
 09:00 - 11:30: Viatge en vehicle des de Potosí cap a Oruro i instal·lació a l'allotjament.
+
 11:30 - 13:30: Visita al Santuari del Socavón i al Museu Mineralògic.
+
 13:30 - 15:00: Dinar típic d'Oruro charquekan.
+
 15:00 - 17:00: Passeig per la Plaça 10 de Febrer, el Far del Conchupata i descans.
+
 17:00 - 17:30: Tornem a l'allotjament per prendre una dutxa descansar.
 
 <img width="1920" height="1080" alt="Captura de pantalla (18)" src="https://github.com/user-attachments/assets/b665433c-6917-4ece-8450-f203db832278" />
@@ -353,8 +373,11 @@ Tornem a La Paz i agafem un bol per torna a casa.
 
 
 09:00 - 12:00: Viatge de retorn en vehicle des d'Oruro cap a La Paz.
+
 12:00 - 13:30: Dinar de comiat i darreres compres d'artesania al centre.
+
 13:30 - 15:30: Trasllat a l'Aeroport Internacional i facturació d'equipatge.
+
 15:30 - 17:30: Embarcament i vol de tornada.
 
 <img width="1920" height="1080" alt="Captura de pantalla (19)" src="https://github.com/user-attachments/assets/92865e8b-271c-4bc2-82fc-87af17deb119" />
