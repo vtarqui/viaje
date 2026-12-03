@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="Techo decorativo con luces empotradas" src="https://github.com/user-attachments/assets/efb4641a-0638-4011-8896-d0cfc168ec1f" />
 
 <img width="260" height="58" alt="imagen_2026-11-25_202732855-removebg-preview" src="https://github.com/user-attachments/assets/cf849875-0bae-4a4c-a00e-a24fe156717d" />
 
