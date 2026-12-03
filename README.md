@@ -269,10 +269,15 @@ He afegit un esdevenimet per cada dia, amb lloc, descripció i activitat.
 Arribada a La Paz:
 
 09:00 - 10:30: Arribada a l'Aeroport Internacional, trasllat en vehicle al centre de La Paz.
+
 10:30 - 12:00: Aclimatació suau i passeig per la Plaça Murillo, Catedral i centre històric.
+
 12:00 - 13:30: Visita al carrer colonial Jaén i al Mercat de les Bruixes.
+
 13:30 - 15:00: Dinar tradicional lleuger al centre de la ciutat.
+
 15:00 - 17:00: Vistes panoràmiques des del Mirador Killi Killi i recorregut amb el telefèric.
+
 17:00 - 17:30: Per finalitzar el dia anem a un hotel o bungalou.
 
 <img width="1920" height="1080" alt="Captura de pantalla (13)" src="https://github.com/user-attachments/assets/731c441f-fefc-4a80-8f48-a9764e7495bb" />
