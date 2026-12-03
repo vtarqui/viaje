@@ -135,7 +135,9 @@ Ara hem de crear la taula amb els paràmetres de cada servei.
 
 <img width="640" height="480" alt="sddefault" src="https://github.com/user-attachments/assets/57e53a6e-3e19-4a11-a25a-9d54bb5e5ee7" />
 
-**Per què un missatge que esborres des del mòbil desapareix també de l'ordinador amb IMAP, i què passaria amb POP3?**
+---
+
+## **Per què un missatge que esborres des del mòbil desapareix també de l'ordinador amb IMAP, i què passaria amb POP3?**
 
 Amb **IMAP**, els correus estan guardats directament al servidor i tots els dispositius estan sincronitzats en temps real. Per això, si esborres un missatge des del mòbil, s'esborra del servidor i desapareix també de l'ordinador. En canvi, amb **POP3**, el correu es descarrega a la memòria de cada dispositiu per separat, així que si l'esborres al mòbil, a l'ordinador el continuaràs tenint igualment.
 
