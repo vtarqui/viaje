@@ -562,3 +562,5 @@ Quan totes les preguntes són correctes apareix això.
 Però si hi ha una sola errada la imatge no sortirà, i el fons del quadre de la resposta i aquesta es posarà de color vermell.
 
 <img width="1920" height="1080" alt="Captura de pantalla (72)" src="https://github.com/user-attachments/assets/58b27988-d95e-45a2-ba0c-38de9ffdec1a" />
+
+<img width="1774" height="887" alt="Espacio de trabajo con logo de GitHub" src="https://github.com/user-attachments/assets/f36be774-9c93-432c-833b-9f7a622d2f5e" />
