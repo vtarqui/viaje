@@ -450,3 +450,18 @@ He triat l'opció d'accés restringit compartir el full únicament amb el profes
 
 <img width="1920" height="1080" alt="Captura de pantalla (69)" src="https://github.com/user-attachments/assets/847b3380-d24b-4b13-9b27-3cc55223f560" />
 
+### **Per pujar nota: Escape Room en full de càlcul**
+
+He creat un petit **Escape Room** a Google full de càlcul basat en el nostre viatge a Bolívia i en els conceptes treballats a la pràctica. Utilitza funcions `IF`, `COUNTIF`, `COUNTA`, `IMAGE` i format condicional per validar les respostes automàticament i mostrar una imatge final en encertar totes les proves.
+
+**Enllaç per jugar a l'Escape Room:** https://docs.google.com/spreadsheets/d/1O-UlL2B2eXrSz_-szbXX4EDqQpUpuMNMPArT6jY3VXk/edit?usp=sharing
+
+**Imatges per demostrar l'esdeveniment:**
+
+Quan totes les preguntes són correctes apareix això.
+
+<img width="1920" height="1080" alt="Captura de pantalla (71)" src="https://github.com/user-attachments/assets/0a816bfa-f48a-4492-bb60-3b3085367daf" />
+
+Però si hi ha una sola errada la imatge no sortirà, i el fons del quadre de la resposta i aquesta es posarà de color vermell.
+
+<img width="1920" height="1080" alt="Captura de pantalla (72)" src="https://github.com/user-attachments/assets/58b27988-d95e-45a2-ba0c-38de9ffdec1a" />
